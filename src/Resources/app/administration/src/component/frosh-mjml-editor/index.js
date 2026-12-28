@@ -225,6 +225,10 @@ Component.register('frosh-mjml-editor', {
         },
 
         optionLabel(item) {
+            if (!item) {
+                return '';
+            }
+
             return item.translated?.label || item.label || item.technicalName;
         },
 
