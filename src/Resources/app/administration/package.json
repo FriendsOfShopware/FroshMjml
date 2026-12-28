@@ -4,10 +4,9 @@
     "main": "index.js",
     "license": "MIT",
     "scripts": {
-        "generate-mjml-tags": "node scripts/generate-mjml-tags.mjs",
-        "postinstall": "node scripts/generate-mjml-tags.mjs"
+        "generate-mjml-tags": "node scripts/generate-mjml-tags.mjs"
     },
-    "dependencies": {
+    "devDependencies": {
         "mjml": "^5.3.0"
     }
 }
