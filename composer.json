@@ -36,8 +36,9 @@
     },
     "require": {
         "php": "^8.2",
-        "shopware/core": "~6.6.2 || ~6.7.0",
-        "shyim/mjml-php": "^0.1.1"
+        "shopware/core": ">=6.6.10.8 <6.7.0 || ~6.7.1",
+        "shyim/mjml-php": "^0.1.1",
+        "twig/twig": "^3.21"
     },
     "scripts": {
         "format": "docker run --rm -v $(pwd):/ext shopware/shopware-cli:latest extension format /ext",
